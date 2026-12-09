@@ -5,7 +5,6 @@ JSON API 1.2 changes will be added here soon
 ### 04-12-2026
 #### Added
 - [Price change completed](https://dev.kladana.com/doc/api/remap/1.2/notification/#notifications-detailed-description-of-notification-types-price-change-completed) notification for the user who started a bulk price change task.
-- New `source` value `changegoodsprices` (Price change) in [Audit filters](https://dev.kladana.com/doc/api/remap/1.2/audit/#audit-audit-filters).
 
 ### 12-11-2026
 #### Added

@@ -76,7 +76,6 @@ Possible values for the `source` parameter are listed below:
 | **restapi** | REST API |
 | **retail** | Point of sale |
 | **app** | All actions |
-| **changegoodsprices** | Price change |
 
 Possible values of the `eventType` and `entityType` parameters are given in the [Filters](../audit/#audit-audit-get-filters) section.
 
@@ -537,7 +536,6 @@ Filtering can be done by the fields described below.
 | **posapi** | POS API |
 | **restapi** | REST API |
 | **scriptor** | Working with scripts |
-| **changegoodsprices** | Price change |
 
 + **uid**-
    String type parameter. The value must be the username of the employee who
@@ -615,8 +613,7 @@ Successful request. The result is a JSON representation of the list of Audit Fil
     "scriptor",
     "exportediclient1c",
     "importediclient1c",
-    "registration",
-    "changegoodsprices"
+    "registration"
   ],
   "entitytype": [
     "organization",
