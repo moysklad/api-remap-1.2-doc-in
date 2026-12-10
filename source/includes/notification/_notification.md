@@ -227,6 +227,7 @@ The format of oldValue and newValue is the same as the format of the field whose
 | **NotificationInvoiceOutOverdue**       | Account           | Overdue invoice that was not paid or not fully paid by the buyer |
 | **NotificationOrderNew**                | Sales Order       | New Sales Order                                                  |
 | **NotificationOrderOverdue**            | Sales Order       | Order expired                                                    |
+| **NotificationPriceChangeCompleted**    | Data exchange     | Price change completed                                           |
 | **NotificationRetailShiftClosed**       | Retail            | Shift closed                                                     |
 | **NotificationRetailShiftOpened**       | Retail            | Shift is open                                                    |
 | **NotificationScript**                  | Scenarios         | Script Notification                                              |
@@ -246,7 +247,6 @@ The format of oldValue and newValue is the same as the format of the field whose
 | **NewMentionInEvent**                   | Employee Mentions | New mention in the event feed                                    |
 | **NewMentionInTaskNote**                | Employee Mentions | New mention in a Task comment                                    |
 | **NewEventInEventFeed**                 | Followed events   | New events in followed object                                    |
-| **NotificationPriceChangeCompleted**    | Data exchange     | Price change completed                                           |
 
 ## Detailed description of notification types
 
