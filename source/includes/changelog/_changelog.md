@@ -6,6 +6,10 @@ See Kladana API 1.2 changelog on [github](https://github.com/moysklad/api-remap-
 
 Learn more about working with the Kladana API in [Workbook](../workbook/#workbook).
 
+### 04-12-2026
+#### Added
+- [Price change completed](../notification/#notifications-detailed-description-of-notification-types-price-change-completed) notification for the user who started a bulk price change task.
+
 ### 12-11-2026
 #### Added
 - An endpoint for working with [Assortment alternatives](../dictionaries/#entities-assortment-alternatives).

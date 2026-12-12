@@ -227,6 +227,7 @@ The format of oldValue and newValue is the same as the format of the field whose
 | **NotificationInvoiceOutOverdue**       | Account           | Overdue invoice that was not paid or not fully paid by the buyer |
 | **NotificationOrderNew**                | Sales Order       | New Sales Order                                                  |
 | **NotificationOrderOverdue**            | Sales Order       | Order expired                                                    |
+| **NotificationPriceChangeCompleted**    | Data exchange     | Price change completed                                           |
 | **NotificationRetailShiftClosed**       | Retail            | Shift closed                                                     |
 | **NotificationRetailShiftOpened**       | Retail            | Shift is open                                                    |
 | **NotificationScript**                  | Scenarios         | Script Notification                                              |
@@ -460,6 +461,57 @@ Successful request. The result is a JSON representation of the Notification.
    "message": "3 lines processed, 0 accounts created, 0 accounts updated.",
    "taskType": "importer_csv_agent",
    "taskState": "completed"
+}
+```
+
+### Price change completed
+#### Notification type
+
+The user who started a bulk price change task receives a `NotificationPriceChangeCompleted` notification when the task finishes.
+
+#### Notification attributes
+
+| Title | Type | Description |
+|-------|------|-------------|
+| **accountId** | UUID | Account ID<br>`+Required when replying` `+Required when creating` |
+| **created** | DateTime | Date and time when the notification was generated<br>`+Required when replying` `+Required when creating` |
+| **description** | String(4096) | Task summary. Returns an empty string when the task has no summary.<br>`+Required when replying` `+Required when creating` |
+| **id** | UUID | Notification ID<br>`+Required when replying` `+Required when creating` |
+| **meta** | [Meta](../#kladana-json-api-general-info-metadata) | Object metadata<br>`+Required when replying` `+Required when creating` |
+| **read** | Boolean | Indicates whether the notification has been read<br>`+Required when replying` `+Required when creating` |
+| **title** | String(255) | Notification title<br>`+Required when replying` `+Required when creating` |
+
+**Parameters**
+
+| Parameter | Description |
+|-----------|-------------|
+| **id** | `string` (required) *Example: b376d4a7-621e-4d36-a6d4-305d87b3ece1* Notification ID. |
+
+> Get the notification with the specified ID.
+
+```shell
+curl --compressed -X GET \
+  "https://api.kladana.com/api/remap/1.2/notification/b376d4a7-621e-4d36-a6d4-305d87b3ece1" \
+  -H "Authorization: Basic <Credentials>" \
+  -H "Accept-Encoding: gzip"
+```
+
+> Response 200 (application/json)
+Successful request. The result is a JSON representation of the notification.
+
+```json
+{
+  "meta": {
+    "href": "https://api.kladana.com/api/remap/1.2/notification/b376d4a7-621e-4d36-a6d4-305d87b3ece1",
+    "type": "NotificationPriceChangeCompleted",
+    "mediaType": "application/json"
+  },
+  "id": "b376d4a7-621e-4d36-a6d4-305d87b3ece1",
+  "accountId": "45eb22e0-0e7b-11e2-1c31-3c4a92f3a0a7",
+  "created": "2026-12-04 10:15:32.047",
+  "read": false,
+  "title": "Price change completed with errors",
+  "description": ""
 }
 ```
 
