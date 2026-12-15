@@ -6,6 +6,10 @@ See Kladana API 1.2 changelog on [github](https://github.com/moysklad/api-remap-
 
 Learn more about working with the Kladana API in [Workbook](../workbook/#workbook).
 
+### 15-12-2026
+#### Added
+- Error [80006](../#kladana-json-api-errors-error-codes-for-handling-unit)
+
 ### 12-11-2026
 #### Added
 - An endpoint for working with [Assortment alternatives](../dictionaries/#entities-assortment-alternatives).
