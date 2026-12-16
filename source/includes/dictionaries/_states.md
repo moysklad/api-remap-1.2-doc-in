@@ -220,7 +220,7 @@ Updated Statuses must contain the identifier in the form of metadata.
 
 ```shell
    curl --compressed -X POST \
-     "https://api.kladana.com/api/remap/1.2/entity/metadata/states" \
+     "https://api.kladana.com/api/remap/1.2/entity/counterparty/metadata/states/batch" \
      -H "Authorization: Basic <Credentials>" \
      -H "Accept-Encoding: gzip" \
      -H "Content-Type: application/json" \
@@ -232,7 +232,7 @@ Updated Statuses must contain the identifier in the form of metadata.
              },
              {
                "meta": {
-                 "href": "https://api.kladana.com/api/remap/1.2/entity/counterparty/metadata/states/b56215dc-60c3-11e7-6adb-ede500000013",
+                 "href": "https://api.kladana.com/api/remap/1.2/entity/counterparty/metadata/states/fb56cae3-2e58-11e6-8a84-bae50000006a",
                  "metadataHref": "https://api.kladana.com/api/remap/1.2/entity/counterparty/metadata",
                  "type": "state",
                  "mediaType": "application/json"
