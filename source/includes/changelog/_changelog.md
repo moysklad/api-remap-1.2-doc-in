@@ -6,9 +6,19 @@ See Kladana API 1.2 changelog on [github](https://github.com/moysklad/api-remap-
 
 Learn more about working with the Kladana API in [Workbook](../workbook/#workbook).
 
-### 28-10-2026
+### 17-12-2026
 #### Added
 - Added endpoints with `/batch` in the path for [bulk creation and update](../#kladana-json-api-general-info-bulk-operations-with-objects-bulk-creation-and-update): `/entity/{type}/batch` and `/entity/{type}/{uuid}/{childpath}/batch` for child resources that support these operations. The existing endpoints without `/batch` remain available.
+
+### 12-11-2026
+#### Added
+- An endpoint for working with [Assortment alternatives](../dictionaries/#entities-assortment-alternatives).
+- Errors [81000-81002](../#kladana-json-api-errors-error-codes-for-alternatives)
+- Error [2035](../#kladana-json-api-errors-format-errors)
+
+### 05-11-2026
+#### Changed
+- The `expenseItem` field in [Write-offs](../documents/#transactions-write-off) is now processed when creating and updating documents, including bulk operations: a valid expense item reference is saved. Previously, the supplied field was ignored.
 
 ### 21-10-2026
 #### Added

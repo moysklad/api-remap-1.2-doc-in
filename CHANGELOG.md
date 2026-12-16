@@ -2,9 +2,19 @@
 
 JSON API 1.2 changes will be added here soon
 
-### 28-10-2026
+### 17-12-2026
 #### Added
 - Added endpoints with `/batch` in the path for [bulk creation and update](https://dev.kladana.com/doc/api/remap/1.2/#kladana-json-api-general-info-bulk-operations-with-objects-bulk-creation-and-update): `/entity/{type}/batch` and `/entity/{type}/{uuid}/{childpath}/batch` for child resources that support these operations. The existing endpoints without `/batch` remain available.
+
+### 12-11-2026
+#### Added
+- An endpoint for working with [Assortment alternatives](https://dev.kladana.com/doc/api/remap/1.2/dictionaries/#entities-assortment-alternatives).
+- Errors [81000-81002](https://dev.kladana.com/doc/api/remap/1.2/#kladana-json-api-errors-error-codes-for-alternatives)
+- Error [2035](https://dev.kladana.com/doc/api/remap/1.2/#kladana-json-api-errors-format-errors)
+
+### 05-11-2026
+#### Changed
+- The `expenseItem` field in [Write-offs](https://dev.kladana.com/doc/api/remap/1.2/documents/#transactions-write-off) is now processed when creating and updating documents, including bulk operations: a valid expense item reference is saved. Previously, the supplied field was ignored.
 
 ### 21-10-2026
 #### Added
