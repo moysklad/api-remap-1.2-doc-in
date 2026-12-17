@@ -775,7 +775,7 @@ This section lists the JSON API error codes and their descriptions.
 | <div id="error_80003">80003</div> | Error saving handling unit: duplicate nested handling units were found in the handling unit                                      | The list of nested Handling Units must not contain duplicate Handling Units.                      |
 | <div id="error_80004">80004</div> | Error saving handling unit: the maximum number of child handling units at the same level has been exceeded                       | The number of nested Handling Units at the same level must not exceed the established limit.      |
 | <div id="error_80005">80005</div> | Error saving handling unit: the maximum allowed number of handling units in the linked handling unit structure has been exceeded | The total number of Handling Units in the linked structure must not exceed the established limit. |
-| <div id="error_80006">80006</div> | Error saving: the handling unit item limit has been exceeded | The total number of positions in the Handling Unit must not exceed the established limit. |
+| <div id="error_80006">80006</div> | Error saving handling unit: the handling unit item limit has been exceeded | The total number of positions in the Handling Unit must not exceed the established limit. |
 
 ### Error codes for alternatives
 
