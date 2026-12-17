@@ -6,6 +6,13 @@ See Kladana API 1.2 changelog on [github](https://github.com/moysklad/api-remap-
 
 Learn more about working with the Kladana API in [Workbook](../workbook/#workbook).
 
+### XX-12-2026
+#### Added
+- Error [80006](../#kladana-json-api-errors-error-codes-for-handling-unit) when creating or updating a [Handling unit](../dictionaries/#entities-handling-unit) or its items if the quantity of bundles or tobacco products is passed as a fractional value
+
+#### Changed
+- The `quantity` field in [Handling unit items](../dictionaries/#entities-handling-unit-handling-unit-items): for items containing bundles or tobacco products, the quantity must be an integer. The check applies when creating, updating and bulk creating/updating Handling units, as well as when creating and updating Handling unit items
+
 ### 17-12-2026
 #### Added
 - Added endpoints with `/batch` in the path for [bulk creation and update](../#kladana-json-api-general-info-bulk-operations-with-objects-bulk-creation-and-update): `/entity/{type}/batch` and `/entity/{type}/{uuid}/{childpath}/batch` for child resources that support these operations. The existing endpoints without `/batch` remain available.
