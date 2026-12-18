@@ -1,8 +1,8 @@
-## Working with Images in Products, Product variants and Bundles
+## Working with Images in Products, Services, Bundles and Product variants
 
-Sometimes you need to add or change multiple images for a product. This can be done in the following ways: 
+Sometimes you need to add or change multiple images for a product, service, bundle or product variant. This can be done in the following ways: 
 
-- update the list of images as part of a product update;
+- update the list of images as part of an entity update;
 - use endpoints to work with images.
  
 To add an image, you need to set the `filename` and `content` fields corresponding to the name and content of the file, encoded in Base64, respectively.
@@ -270,7 +270,7 @@ curl --compressed -X GET \
   ```
 
 Now consider another option for working with images. Suppose there is a product and you need to update its images.
-To do this, you can use the endpoint for working with product images.
+To do this, you can use the endpoint for working with images. The same endpoint is available for a service, bundle and product variant: the entity type in the request path changes.
 
 > Request to update product images
 

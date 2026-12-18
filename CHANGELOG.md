@@ -2,6 +2,10 @@
 
 JSON API 1.2 changes will be added here soon
 
+### 18-12-2026
+#### Added
+- Field `images` in [Service](https://dev.kladana.com/doc/api/remap/1.2/dictionaries/#entities-service) (no more than 10 images). Working with images is described in the [Image](https://dev.kladana.com/doc/api/remap/1.2/dictionaries/#entities-image) section
+
 ### 17-12-2026
 #### Added
 - Added endpoints with `/batch` in the path for [bulk creation and update](https://dev.kladana.com/doc/api/remap/1.2/#kladana-json-api-general-info-bulk-operations-with-objects-bulk-creation-and-update): `/entity/{type}/batch` and `/entity/{type}/{uuid}/{childpath}/batch` for child resources that support these operations. The existing endpoints without `/batch` remain available.

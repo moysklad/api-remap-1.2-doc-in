@@ -33,7 +33,7 @@ To access the report via the API, you need the access rights to view the Profit 
 | **code** | String(255) | Product or service code |
 | **uom* | Object | Unit of measurement |
 | **article** | String(255) | Product SKU |
-| **images** | Object | Product Image |
+| **images** | Object | Product or Service Image |
 
 #### Attributes available for filtering
 
