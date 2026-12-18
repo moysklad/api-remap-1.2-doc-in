@@ -138,6 +138,8 @@ Handling unit Items is a list of products/batches/variants/bundles. The Handling
 | quantity   | Float         | Quantity of the Product/Batch/Variant/Bundle in the handling unit<br>`+Required when replying`              |
 | things     | Array(String) | Serial Numbers                                                                                              |
 
+If an item contains a bundle or tobacco products, the value of the **quantity** field must be an integer. 
+
 ### Get a list of Handling units
 
 Query all Handling units on this account. Result: JSON object including fields:
@@ -953,7 +955,7 @@ Request to create a new item in the Handling unit. For successful creation, the 
 
 + **assortment** - Link to the product/batches/product variant/set that the item represents.
   Learn more about the field in the description of [Handling unit items](../dictionaries/#entities-handling-unit-handling-unit-items).
-+ **quantity** - Quantity of the specified item. It must be positive, otherwise an error occurs. You can create one or more Handling unit items at the same time. All items created by the request will be added to the existing ones.
++ **quantity** - Quantity of the specified item. It must be positive, otherwise an error occurs. If the item contains a bundle or tobacco products, the quantity must be an integer. You can create one or more Handling unit items at the same time. All items created by the request will be added to the existing ones.
 
 **Parameters**
 
