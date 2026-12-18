@@ -230,6 +230,16 @@ curl --compressed -X GET \
       "externalCode": "DDBfxV4djLuOlbr80-I1A0",
       "archived": false,
       "pathName": "",
+      "images": {
+        "meta": {
+          "href": "https://api.kladana.com/api/remap/1.2/entity/service/437f2d67-36e7-11e7-8a7f-40d0000000df/images",
+          "type": "image",
+          "mediaType": "application/json",
+          "size": 0,
+          "limit": 1000,
+          "offset": 0
+        }
+      },
       "barcodes": [
         {
           "ean13": "34875834765872435"
