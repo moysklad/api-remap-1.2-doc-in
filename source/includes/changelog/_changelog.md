@@ -6,9 +6,13 @@ See Kladana API 1.2 changelog on [github](https://github.com/moysklad/api-remap-
 
 Learn more about working with the Kladana API in [Workbook](../workbook/#workbook).
 
-### 04-12-2026
+### 21-12-2026
 #### Added
 - [Price change completed](../notification/#notifications-detailed-description-of-notification-types-price-change-completed) notification for the user who started a bulk price change task.
+
+### 17-12-2026
+#### Added
+- Added endpoints with `/batch` in the path for [bulk creation and update](../#kladana-json-api-general-info-bulk-operations-with-objects-bulk-creation-and-update): `/entity/{type}/batch` and `/entity/{type}/{uuid}/{childpath}/batch` for child resources that support these operations. The existing endpoints without `/batch` remain available.
 
 ### 12-11-2026
 #### Added
